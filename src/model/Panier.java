@@ -15,6 +15,7 @@ public class Panier {
 	}
 
 	public Panier(LivraisonStrategy strategieLivraison) {
+		this();
 		setStrategieLivraison(strategieLivraison);
 	}
 

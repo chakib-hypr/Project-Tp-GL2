@@ -5,6 +5,7 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
+
 public class Commande {
 	private final String reference;
 	private final LocalDateTime dateCreation;
@@ -15,6 +16,7 @@ public class Commande {
 	private final String modeLivraison;
 	private String statut;
 
+	
 	public Commande(String reference, Panier panier) {
 		if (panier == null || panier.getElements().isEmpty()) {
 			throw new IllegalArgumentException("Impossible de créer une commande à partir d'un panier vide.");
